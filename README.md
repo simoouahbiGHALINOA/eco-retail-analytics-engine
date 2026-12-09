@@ -1,16 +1,25 @@
 # eco-retail-analytics-engine
 
-A streaming analytics engine that computes reproducible aggregates with bounded windows.
+An offline sales and inventory analytics library for deterministic store/SKU reporting over an explicit time window.
 
-## Domain
+## What it does
 
-This repository implements retail commerce behavior around products and order records.
+`AnalyzeRetailSales`:
+
+- Filters transaction rows to the half-open interval `[from, until)`.
+- Calculates store/SKU units sold and revenue in integer cents, plus report-wide totals.
+- Joins optional inventory snapshots to show on-hand units and days of supply.
+- Includes stock-only items without inventing sales demand.
+- Ranks items by revenue, units, store, and SKU in a stable order.
+- Rejects invalid windows, malformed records, duplicate inventory snapshots, and integer overflow.
 
 ## Run
 
 ```powershell
 go run ./cmd/demo
 ```
+
+The demo data is synthetic: store IDs, SKUs, transaction times, prices, unit counts, and stock values are illustrative and do not describe real sales or customers. This project makes no network calls and reads no external data sources.
 
 ## Validate
 
@@ -21,11 +30,9 @@ go test ./...
 go build ./...
 ```
 
-## Architecture
+## Documentation
 
-- Typed domain model
-- Explicit validation and invariants
-- Deterministic core logic
-- Command-line demonstration
-- Unit tests
-- GitHub Actions CI
+- [Architecture](docs/architecture.md)
+- [Sales and inventory overview](docs/index.html)
+
+The Pages workflow publishes the static `docs/` directory; it does not configure repository Pages settings.

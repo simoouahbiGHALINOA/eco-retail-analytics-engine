@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offline retail analytics for store/SKU sales, revenue, and inventory coverage.">
+  <title>Retail Sales &amp; Inventory Analytics</title>
+  <style>
+    :root { color-scheme: light; --ink: #322747; --muted: #665c78; --paper: #f6f3fa; --card: #fff; --purple: #7042a1; --line: #e3d9ee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, sans-serif; }
+    main { width: min(980px, 92vw); margin: 0 auto; padding: 3rem 0 4rem; }
+    .eyebrow { color: var(--purple); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 760px; margin: .4rem 0 1rem; font-size: clamp(2.4rem, 7vw, 4.5rem); line-height: 1.05; }
+    .lead { max-width: 700px; color: var(--muted); font-size: 1.15rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 2rem 0; }
+    article, .notice { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 1.25rem; }
+    article h2 { margin: 0 0 .35rem; font-size: 1.1rem; }
+    article p { margin: 0; color: var(--muted); }
+    .metric { display: block; color: var(--purple); font-size: 1.5rem; font-weight: 750; }
+    code { border-radius: 4px; background: #f0eaf6; padding: .15rem .35rem; }
+    .notice { border-left: 4px solid var(--purple); }
+    footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Retail analytics · explicit sales windows</p>
+    <h1>Connect what sold to what is still on the shelf.</h1>
+    <p class="lead">Summarize store/SKU transactions and optional on-hand snapshots in a single deterministic Go report—with revenue, daily demand, and days-of-supply indicators.</p>
+    <section class="grid" aria-label="Analytics outputs">
+      <article><span class="metric">Sales &amp; revenue</span><h2>Windowed performance</h2><p>Aggregate units and integer-cent revenue only for the chosen start-inclusive, end-exclusive interval.</p></article>
+      <article><span class="metric">Daily demand</span><h2>Average units sold</h2><p>Normalize item sales to the requested reporting-window duration.</p></article>
+      <article><span class="metric">Stock coverage</span><h2>Days of supply</h2><p>Compare a supplied inventory snapshot with recent average unit demand.</p></article>
+    </section>
+    <section class="notice" aria-labelledby="sample-title">
+      <h2 id="sample-title">Synthetic data, no live feed</h2>
+      <p>The demo uses fabricated store IDs, SKUs, quantities, prices, timestamps, and inventory counts. It contains no customer data and makes no network calls.</p>
+      <p>Run locally with <code>go run ./cmd/demo</code>. See the <a href="architecture.md">architecture notes</a> and <a href="https://github.com/simoouahbiGHALINOA/eco-retail-analytics-engine">source repository</a>.</p>
+    </section>
+    <footer>Days of supply is an explanatory ratio, not a forecast or replenishment order. Real reporting requires validated source data and business rules.</footer>
+  </main>
+</body>
+</html>
