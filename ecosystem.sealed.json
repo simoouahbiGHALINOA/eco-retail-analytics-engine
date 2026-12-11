@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-retail-analytics-engine",
+  "iv": "iN1sdKT_IlHpvu0X",
+  "authTag": "mPwFQasDkDI3v5c0lxssGw",
+  "ciphertext": "ol4KCGuFwdTSok9kNorxVufdRlD5L-QWKXPB2eQQVoyKrAOoFLNyEQNvMMmq7TKjm3T4RTsKkXe0hIPyfVNg-E2ZsirOzcx2oXDsvH-o7eW-UAUPGF4B_wnhCB93NvtLtfJRcg3F8mXgT0T0tKLjMJWnildVWjlEwlVhLfVGTAXyss6_6sv3RVEzEr5Ge3xiq6aL86Oq7QswML2U1oT7kyCGINj5QK1lrbRSQ1SGPy7q81VPA2o2YgCepQmo1pRZ_2aEL7v_IPJD7vSXApUppjbR8bHRbukU6nzWjrsPLq4T7HXB1I7BOFPbqRBlnuL3R4POABoL4h1RphyHMOTsgWWx9i7VI5WNVyIUc9nEySlXmqX4ogBGLYPmqPqdA2n5VRpOGUolQNuGtSUeKvBAYLRusqs-19wcJjFdNTcM5-niTK4pxlswyMQvqB16HXoEFFwLaiJqhqjI-fnVg0GqYlIhsTWm3I4fh33CRpSdINNF7cbKCpecnMnxJLWNmQbnWLr29TRf9ZRadyxJTSoad9NmgGBT7_noT4URl915F-tyKWyCvUX7YjHngh1pxZ1NEUraD-rdXTl6V-FqX0_JaKTxtQ9kJWNodTNPSghs2KUJ_NyIZYAHQXE0xDOU57rxqy02gOqM9FdyJOj_hc2OU1oULAOa63H518sj6_qCF2AaOzB9aXFttnJYTjqxqEznuUYfb1BYTn_JEQ9lsS5t4XcJLMkKds_8zO2YFf_bLZggCD6yAP4Rs_VFkUtx2HizYu5wl_yDTw",
+  "encryptedAt": "2026-12-11T11:28:58.170Z"
+}
